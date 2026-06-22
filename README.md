@@ -1,5 +1,4 @@
-# Android Project Setup Script
-Script Setting up a complete build environment for android apps
+
 # Android Project Builder
 ### Setup, Usage & Reference Guide
 
